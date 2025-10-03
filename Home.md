@@ -13,3 +13,6 @@ Welcome to the python-uv-devcontainer wiki!
 <img width="1484" alt="Screenshot 2025-04-23 at 18 28 17" src="https://github.com/user-attachments/assets/87ba4554-41b9-409a-ab69-60f061c9d288" />
 <img width="577" alt="Screenshot 2025-04-24 at 11 59 28" src="https://github.com/user-attachments/assets/19be24ad-fdc6-4a34-9f98-8b39db0dc9d4" />
 <img width="222" alt="Screenshot 2025-04-25 at 10 57 33" src="https://github.com/user-attachments/assets/25d5745d-3b19-4e58-8a03-2af811ce09a2" />
+
+![Devcontainer-opening-demo-3](https://github.com/user-attachments/assets/8eb4d9ef-0ce8-44ec-9f81-48d1ccdaf229)
+
